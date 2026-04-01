@@ -330,7 +330,7 @@ If navigation errors out or requires additional auth:
   "description": "Rich 3-5 sentence description of the page.",
   "tags": ["folder-tag", "domain-tag", "content-tag"],
   "category": "Work — Documents",
-  "favicon": "https://www.google.com/s2/favicons?domain=DOMAIN&sz=64",
+  "favicon": "https://icons.duckduckgo.com/ip3/DOMAIN.ico",
   "screenshot": "screenshots/{id}.png",
   "screenshotFailed": false,
   "fetchFailed": false,

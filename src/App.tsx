@@ -66,6 +66,11 @@ export default function App() {
   }, []);
 
   useEffect(() => {
+    // Try inline data first (for file:// standalone mode), then fetch
+    if ((window as any).__BOOKMARKS_DATA__) {
+      setData((window as any).__BOOKMARKS_DATA__);
+      return;
+    }
     fetch("./bookmarks.json")
       .then((r) => {
         if (!r.ok) throw new Error("bookmarks.json not found. Run `npm run sync` first.");

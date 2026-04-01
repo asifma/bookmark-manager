@@ -2,6 +2,8 @@
 
 A local-first bookmark manager that reads your **Chrome or Edge** bookmarks, enriches them with AI-generated descriptions and screenshots, and displays everything in a searchable, themeable dashboard.
 
+![Bookmarks Manager](docs/bookmarks-manager.png)
+
 ![React](https://img.shields.io/badge/React-19-blue) ![Vite](https://img.shields.io/badge/Vite-8-purple) ![Tailwind](https://img.shields.io/badge/Tailwind-4-cyan)
 
 ## Features

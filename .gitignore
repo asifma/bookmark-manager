@@ -13,4 +13,6 @@ dist/
 # Node
 node_modules/
 .DS_Store
-plan.md
+
+# Private docs & plans
+docs/plan.md

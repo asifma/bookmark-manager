@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
+    "dev": "cp bookmarks.json public/bookmarks.json && vite",
+    "build": "cp bookmarks.json public/bookmarks.json && tsc && vite build && node -e \"const fs=require('fs');const h=fs.readFileSync('dist/index.html','utf8');const d=fs.readFileSync('bookmarks.json','utf8');fs.writeFileSync('dist/index.html',h.replace('</head>','<script>window.__BOOKMARKS_DATA__='+d+';</script></head>'))\"",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -19,6 +19,7 @@
     "@vitejs/plugin-react": "^6.0.1",
     "tailwindcss": "^4.2.2",
     "typescript": "^6.0.2",
-    "vite": "^8.0.3"
+    "vite": "^8.0.3",
+    "vite-plugin-singlefile": "^2.3.2"
   }
 }
