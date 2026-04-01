@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ── Light theme (default) ── */
+:root,
+[data-theme="light"] {
+  --color-bg: #f8fafc;
+  --color-card: #ffffff;
+  --color-text: #1e293b;
+  --color-muted: #64748b;
+  --color-border: #e2e8f0;
+  --color-accent: #3b82f6;
+  --color-tag-bg: #eff6ff;
+  --color-tag-text: #1d4ed8;
+  --color-header-bg: rgba(248, 250, 252, 0.9);
+  --color-glow: transparent;
+}
+
+/* ── Dark theme ── */
+.dark,
+[data-theme="dark"] {
+  --color-bg: #0f172a;
+  --color-card: #1e293b;
+  --color-text: #f1f5f9;
+  --color-muted: #94a3b8;
+  --color-border: #334155;
+  --color-accent: #60a5fa;
+  --color-tag-bg: #1e3a5f;
+  --color-tag-text: #93c5fd;
+  --color-header-bg: rgba(15, 23, 42, 0.9);
+  --color-glow: transparent;
+}
+
+/* ── Cyberpunk theme ── */
+[data-theme="cyberpunk"] {
+  --color-bg: #0d0015;
+  --color-card: #1a0a2e;
+  --color-text: #f0e0ff;
+  --color-muted: #a78bba;
+  --color-border: #3d1a6e;
+  --color-accent: #ff2d95;
+  --color-tag-bg: #2a0e4a;
+  --color-tag-text: #e879f9;
+  --color-header-bg: rgba(13, 0, 21, 0.95);
+  --color-glow: #c026d3;
+  --color-accent-alt: #a855f7;
+}
+
+/* ── Sunset theme ── */
+[data-theme="sunset"] {
+  --color-bg: #1a1016;
+  --color-card: #2a1a22;
+  --color-text: #fde8d0;
+  --color-muted: #c4978a;
+  --color-border: #3d2a30;
+  --color-accent: #ff6b35;
+  --color-tag-bg: #351e24;
+  --color-tag-text: #ffb088;
+  --color-header-bg: rgba(26, 16, 22, 0.95);
+  --color-glow: #ff6b35;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  margin: 0;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* ── Glow effects for cyberpunk / sunset ── */
+[data-theme="cyberpunk"] .card-glow:hover,
+[data-theme="sunset"] .card-glow:hover {
+  box-shadow: 0 0 20px color-mix(in srgb, var(--color-glow) 25%, transparent);
+}
+
+[data-theme="cyberpunk"] .logo-icon {
+  background: linear-gradient(135deg, #ff2d95, #a855f7) !important;
+}
+
+[data-theme="cyberpunk"] .logo-text {
+  background: linear-gradient(135deg, #ff2d95, #e879f9, #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── Command palette overlay ── */
+.cmd-backdrop {
+  animation: cmd-fade-in 0.15s ease-out;
+}
+.cmd-panel {
+  animation: cmd-slide-in 0.15s ease-out;
+}
+@keyframes cmd-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes cmd-slide-in {
+  from { opacity: 0; transform: translateY(-20px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* ── Card entrance animations ── */
+.card-enter {
+  animation: card-fade-up 0.35s ease-out both;
+}
+@keyframes card-fade-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Failed bookmark styling ── */
+.bookmark-failed {
+  opacity: 0.6;
+  position: relative;
+}
+.bookmark-failed:hover {
+  opacity: 0.85;
+}
+.failed-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(239, 68, 68, 0.9);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  z-index: 2;
+}
+
+/* ── Command palette keyboard highlight ── */
+.cmd-item-active {
+  background-color: var(--color-tag-bg) !important;
+}
+
+/* ── List view row ── */
+.list-row {
+  transition: background-color 0.15s;
+}
+.list-row:hover {
+  background-color: var(--color-tag-bg);
+}

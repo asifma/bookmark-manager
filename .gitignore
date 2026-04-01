@@ -1,0 +1,16 @@
+# Enriched bookmark data (contains personal URLs & descriptions)
+bookmarks.json
+
+# Page screenshots (may contain sensitive page content)
+public/screenshots/
+
+# Playwright MCP temp files
+.playwright-mcp/
+
+# Build output
+dist/
+
+# Node
+node_modules/
+.DS_Store
+plan.md
