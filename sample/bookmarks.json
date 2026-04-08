@@ -1,0 +1,80 @@
+{
+  "lastSynced": "2026-04-01T12:00:00Z",
+  "bookmarks": [
+    {
+      "id": "a1b2c3d4e5f6",
+      "url": "https://github.com/asifma/bookmark-manager",
+      "originalName": "asifma/bookmark-manager",
+      "title": "Bookmark Manager — GitHub Repository",
+      "description": "A personal bookmark manager that syncs Chrome bookmarks, enriches them with screenshots and AI-generated descriptions, and displays them in a searchable dashboard. Built with React, Vite, and Tailwind CSS. Uses Chrome DevTools MCP and Playwright MCP for browser automation and page capture.",
+      "tags": ["github", "development", "bookmarks", "react", "open-source"],
+      "category": "Development",
+      "favicon": "https://icons.duckduckgo.com/ip3/github.com.ico",
+      "screenshot": "screenshots/a1b2c3d4e5f6.png",
+      "screenshotFailed": false,
+      "fetchFailed": false,
+      "dateAdded": "2026-03-15T10:00:00+00:00",
+      "dateEnriched": "2026-04-01T12:00:00Z"
+    },
+    {
+      "id": "b2c3d4e5f6a7",
+      "url": "https://learn.microsoft.com",
+      "originalName": "Microsoft Learn",
+      "title": "Microsoft Learn — Documentation & Training",
+      "description": "Microsoft's official learning platform with free documentation, tutorials, and certification paths. Covers Azure, Microsoft 365, Dynamics 365, Power Platform, and more. Features hands-on labs, learning paths, and interactive training modules for all skill levels.",
+      "tags": ["microsoft", "learning", "docs", "training", "azure"],
+      "category": "Work — AI & Learning",
+      "favicon": "https://icons.duckduckgo.com/ip3/learn.microsoft.com.ico",
+      "screenshot": "screenshots/b2c3d4e5f6a7.png",
+      "screenshotFailed": false,
+      "fetchFailed": false,
+      "dateAdded": "2026-03-15T10:05:00+00:00",
+      "dateEnriched": "2026-04-01T12:00:00Z"
+    },
+    {
+      "id": "c3d4e5f6a7b8",
+      "url": "https://news.ycombinator.com",
+      "originalName": "Hacker News",
+      "title": "Hacker News — Tech News & Discussion",
+      "description": "Hacker News is a social news website focused on computer science and entrepreneurship, run by Y Combinator. Features user-submitted stories covering technology, startups, programming, and science. Known for its thoughtful comment discussions and minimalist design.",
+      "tags": ["news", "tech", "startups", "community"],
+      "category": "Personal",
+      "favicon": "https://icons.duckduckgo.com/ip3/news.ycombinator.com.ico",
+      "screenshot": "screenshots/c3d4e5f6a7b8.png",
+      "screenshotFailed": false,
+      "fetchFailed": false,
+      "dateAdded": "2026-03-15T10:10:00+00:00",
+      "dateEnriched": "2026-04-01T12:00:00Z"
+    },
+    {
+      "id": "d4e5f6a7b8c9",
+      "url": "https://code.visualstudio.com",
+      "originalName": "Visual Studio Code",
+      "title": "VS Code — Code Editor by Microsoft",
+      "description": "Visual Studio Code is a free, open-source code editor by Microsoft. Features IntelliSense, debugging, Git integration, extensions marketplace, and GitHub Copilot. Available for Windows, macOS, and Linux. The most popular code editor worldwide with thousands of extensions.",
+      "tags": ["microsoft", "vscode", "editor", "development", "tools"],
+      "category": "Development",
+      "favicon": "https://icons.duckduckgo.com/ip3/code.visualstudio.com.ico",
+      "screenshot": "screenshots/d4e5f6a7b8c9.png",
+      "screenshotFailed": false,
+      "fetchFailed": false,
+      "dateAdded": "2026-03-15T10:15:00+00:00",
+      "dateEnriched": "2026-04-01T12:00:00Z"
+    },
+    {
+      "id": "e5f6a7b8c9d0",
+      "url": "https://developer.microsoft.com/en-us/microsoft-365",
+      "originalName": "Microsoft 365 Dev Center",
+      "title": "Microsoft 365 Dev Center — Build Intelligent Experiences",
+      "description": "Microsoft's developer hub for building intelligent experiences that extend Microsoft 365. Focused on reimagining productivity, collaboration, and communication. Provides resources to Explore, Learn, read Docs, join the Community, and access the Developer Program. Build apps using Word, Excel, PowerPoint, Outlook, Teams, and other M365 services.",
+      "tags": ["microsoft", "developer", "m365", "api", "development"],
+      "category": "Development",
+      "favicon": "https://icons.duckduckgo.com/ip3/developer.microsoft.com.ico",
+      "screenshot": "screenshots/e5f6a7b8c9d0.png",
+      "screenshotFailed": false,
+      "fetchFailed": false,
+      "dateAdded": "2026-03-15T10:20:00+00:00",
+      "dateEnriched": "2026-04-01T12:00:00Z"
+    }
+  ]
+}
