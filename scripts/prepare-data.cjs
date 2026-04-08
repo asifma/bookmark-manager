@@ -11,7 +11,12 @@ const publicBookmarks = path.join(root, "public", "bookmarks.json");
 const screenshotsDir = path.join(root, "public", "screenshots");
 const sampleScreenshots = path.join(root, "sample", "screenshots");
 
-// 1. Copy bookmarks.json → public/bookmarks.json
+// 1. Ensure public/ and public/screenshots/ exist
+const publicDir = path.join(root, "public");
+if (!fs.existsSync(publicDir)) fs.mkdirSync(publicDir, { recursive: true });
+if (!fs.existsSync(screenshotsDir)) fs.mkdirSync(screenshotsDir, { recursive: true });
+
+// 2. Copy bookmarks.json → public/bookmarks.json
 if (fs.existsSync(bookmarks)) {
   fs.copyFileSync(bookmarks, publicBookmarks);
   console.log("Using personal bookmarks.json");
@@ -22,11 +27,6 @@ if (fs.existsSync(bookmarks)) {
 } else {
   console.error("No bookmarks.json or sample/bookmarks.json found!");
   process.exit(1);
-}
-
-// 2. Ensure public/screenshots/ exists
-if (!fs.existsSync(screenshotsDir)) {
-  fs.mkdirSync(screenshotsDir, { recursive: true });
 }
 
 // 3. If public/screenshots/ is empty, copy sample screenshots
