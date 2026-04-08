@@ -31,7 +31,7 @@ A local-first bookmark manager that reads your **Chrome or Edge** bookmarks, enr
 ### Install & Run
 
 ```bash
-git clone https://github.com/yourusername/bookmark-manager.git
+git clone https://github.com/asifma/bookmark-manager.git
 cd bookmark-manager
 npm install
 npm run dev
@@ -43,10 +43,30 @@ Open http://localhost:5173 in your browser. On first load, you'll see a prompt t
 
 ```bash
 npm run build
+```
+
+The `dist/index.html` is a **self-contained standalone file** with all JS, CSS, and bookmark data inlined. You can open it directly from the file system — no server needed. Screenshots load from the `screenshots/` folder next to the HTML file.
+
+To preview with a local server:
+
+```bash
 npm run preview
 ```
 
-The `dist/` folder contains the static site. You can serve it with any static file server or set it as your browser's new tab page.
+### Demo vs Personal Data
+
+The repo ships with **sample data** (`sample/bookmarks.json` + `sample/screenshots/`) so the app works out of the box. Your real personal bookmarks are **never committed** — they stay local and are gitignored.
+
+| File | In Git? | Purpose |
+|------|---------|---------|
+| `sample/bookmarks.json` | Yes | 5 demo bookmarks for the live demo site |
+| `sample/screenshots/` | Yes | Demo screenshots |
+| `bookmarks.json` | No (gitignored) | Your real enriched bookmarks |
+| `public/screenshots/` | No (gitignored) | Your real page screenshots |
+
+**How the build handles this:**
+- If `bookmarks.json` exists at the root → uses your personal data (local dev)
+- If not → falls back to `sample/` data (CI/deployment)
 
 ## How Syncing Works
 
@@ -118,8 +138,14 @@ This connects to your running Chrome instance and shares existing login sessions
 bookmark-manager/
 ├── .agents/skills/sync-bookmarks/
 │   └── SKILL.md              # Copilot agent skill for syncing
-├── bookmarks.json             # Enriched bookmark data (gitignored)
-├── public/screenshots/        # Page screenshots (gitignored)
+├── sample/
+│   ├── bookmarks.json         # Demo bookmarks (committed to repo)
+│   └── screenshots/           # Demo screenshots (committed to repo)
+├── scripts/
+│   ├── prepare-data.cjs       # Copies real or sample data to public/
+│   └── inject-data.cjs        # Inlines data into dist/index.html
+├── bookmarks.json             # Your enriched bookmark data (gitignored)
+├── public/screenshots/        # Your page screenshots (gitignored)
 ├── src/
 │   ├── App.tsx                # Root component — state, filtering, layout
 │   ├── SearchBar.tsx          # Header — search, tags, theme & view toggles

@@ -1,5 +1,6 @@
 # Enriched bookmark data (contains personal URLs & descriptions)
 bookmarks.json
+public/bookmarks.json
 
 # Page screenshots (may contain sensitive page content)
 public/screenshots/
